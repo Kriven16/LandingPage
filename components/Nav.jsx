@@ -2,11 +2,11 @@ import React from "react";
 
 const Nav = () => {
   return ( 
-    <nav className="bg-bg1 flex items-center justify-around py-6 ">
+    <nav className="bg-bg1 py-6 lg:flex lg:items-center lg:justify-around flex  items-center justify-around   ">
       <div>
         <img src="./logo.png" alt="" />
       </div>
-      <ul className="flex gap-12 ">
+      <ul className="lg:flex lg:gap-12    hidden ">
         <li >
           <a href="">Home</a>
         </li>
